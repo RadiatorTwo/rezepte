@@ -162,6 +162,7 @@
 * [Apfel Pastila (Apfel Marshmallow)](https://radiatortwo.github.io/rezepte/ApfelPastila)
 * [Schmorfleisch nach Landart (Жаркое по-деревенски)](https://radiatortwo.github.io/rezepte/ZharkoePoDerevenski)
 * [Fleisch mit Kartoffeln im Ofen (Мясо с картошкой в духовке)](https://radiatortwo.github.io/rezepte/FleischMitKartoffelnImOfen)
+* [Faule Manti (Ленивые манты)](https://radiatortwo.github.io/rezepte/FauleManti)
 
 ## Italienisch
 * [Pizza Lievito Madre](https://radiatortwo.github.io/rezepte/PizzaLievitoMadre)
