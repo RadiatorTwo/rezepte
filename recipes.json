@@ -1,5 +1,195 @@
 [
   {
+    "id": "FauleManti",
+    "title": "Faule Manti (Ленивые манты)",
+    "image": "https://radiatortwo.github.io/rezepte/pics/faule-manti.webp",
+    "ingredients": [
+      {
+        "amount": 60.0,
+        "amount_max": null,
+        "unit": "ml",
+        "name": "Wasser",
+        "group": "Für den Teig",
+        "original": "60 ml Wasser"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "",
+        "name": "Ei",
+        "group": "Für den Teig",
+        "original": "1 Ei"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "TL",
+        "name": "Salz",
+        "group": "Für den Teig",
+        "original": "1 TL Salz"
+      },
+      {
+        "amount": 200.0,
+        "amount_max": null,
+        "unit": "g",
+        "name": "Mehl",
+        "group": "Für den Teig",
+        "original": "200 g Mehl"
+      },
+      {
+        "amount": 2.0,
+        "amount_max": null,
+        "unit": "",
+        "name": "Zwiebeln",
+        "group": "Für die Füllung",
+        "original": "2 Zwiebeln"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "",
+        "name": "Kartoffel",
+        "group": "Für die Füllung",
+        "original": "1 Kartoffel"
+      },
+      {
+        "amount": 350.0,
+        "amount_max": null,
+        "unit": "g",
+        "name": "Rinderhackfleisch",
+        "group": "Für die Füllung",
+        "original": "350 g Rinderhackfleisch"
+      },
+      {
+        "amount": null,
+        "amount_max": null,
+        "unit": "",
+        "name": "Salz und Gewürze nach Geschmack",
+        "group": "Für die Füllung",
+        "original": "Salz und Gewürze nach Geschmack"
+      },
+      {
+        "amount": 30.0,
+        "amount_max": null,
+        "unit": "ml",
+        "name": "Pflanzenöl",
+        "group": "Für die Füllung",
+        "original": "30 ml Pflanzenöl"
+      },
+      {
+        "amount": 30.0,
+        "amount_max": null,
+        "unit": "ml",
+        "name": "Pflanzenöl",
+        "group": "Zum Anbraten",
+        "original": "30 ml Pflanzenöl"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "",
+        "name": "Zwiebel",
+        "group": "Zum Anbraten",
+        "original": "1 Zwiebel"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "",
+        "name": "Karotte",
+        "group": "Zum Anbraten",
+        "original": "1 Karotte"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "",
+        "name": "Kartoffel",
+        "group": "Zum Anbraten",
+        "original": "1 Kartoffel"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "EL",
+        "name": "Tomatenmark",
+        "group": "Zum Anbraten",
+        "original": "1 EL Tomatenmark"
+      },
+      {
+        "amount": 1.0,
+        "amount_max": null,
+        "unit": "",
+        "name": "Tomate",
+        "group": "Zum Anbraten",
+        "original": "1 Tomate"
+      },
+      {
+        "amount": null,
+        "amount_max": null,
+        "unit": "",
+        "name": "Salz nach Geschmack",
+        "group": "Zum Anbraten",
+        "original": "Salz nach Geschmack"
+      },
+      {
+        "amount": null,
+        "amount_max": null,
+        "unit": "",
+        "name": "Kohl nach Belieben",
+        "group": "Zum Anbraten",
+        "original": "Kohl nach Belieben"
+      },
+      {
+        "amount": 200.0,
+        "amount_max": null,
+        "unit": "ml",
+        "name": "Wasser",
+        "group": "Zum Anbraten",
+        "original": "200 ml Wasser"
+      },
+      {
+        "amount": null,
+        "amount_max": null,
+        "unit": "",
+        "name": "Frische Kräuter nach Geschmack",
+        "group": "Zum Anbraten",
+        "original": "Frische Kräuter nach Geschmack"
+      }
+    ],
+    "instructions": [
+      {
+        "text": "Aus Wasser, Ei, Salz und Mehl einen Teig kneten und 20 Minuten ruhen lassen.",
+        "group": "Für den Teig"
+      },
+      {
+        "text": "Zwiebeln und Kartoffel fein hacken und mit Rinderhackfleisch, Salz, Gewürzen und Pflanzenöl vermischen.",
+        "group": "Für die Füllung"
+      },
+      {
+        "text": "Öl erhitzen und Zwiebel, Karotte und Kartoffel darin anbraten. Tomatenmark, Tomate, Salz und nach Belieben Kohl hinzufügen.",
+        "group": "Zum Anbraten"
+      },
+      {
+        "text": "Den Teig etwa 1–2 mm dünn zu einem Rechteck von ca. 30 × 40 cm ausrollen. Die Füllung gleichmäßig darauf verteilen und den Teig von der langen Seite her fest aufrollen. Die Rolle in ca. 4 cm breite Stücke schneiden und diese nebeneinander auf das Gemüse in der Pfanne setzen.",
+        "group": "Zum Anbraten"
+      },
+      {
+        "text": "Das Wasser angießen und alles zugedeckt bei schwacher Hitze 40 Minuten schmoren.",
+        "group": "Zum Anbraten"
+      },
+      {
+        "text": "Das fertige Gericht vor dem Servieren mit frischen Kräutern bestreuen.",
+        "group": "Zum Anbraten"
+      }
+    ],
+    "notes": [
+      "Unbedingt hochwertiges Hackfleisch und frisches Gemüse verwenden, das sorgt für den besten Geschmack."
+    ],
+    "category": "Russisch",
+    "servings": 4
+  },
+  {
     "id": "PeachCobblerChickenWings",
     "title": "Peach Cobbler Chicken Wings",
     "image": "https://radiatortwo.github.io/rezepte/pics/peach-cobbler-chicken-wings.webp",
